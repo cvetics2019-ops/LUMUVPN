@@ -1,0 +1,31 @@
+#profile-title: ❄️ scandic_VPN ❄️
+
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:1?encryption=none&security=none&type=tcp#🎁 Create by @lumunaria
+
+vless://625b079b-68be-4b12-9fcc-17e6b467c261@185.137.233.57:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=eh.vk.ru&fp=edge&pbk=KIA2cXP0NCnJ3EuwRI4pPENSWhf17D_GJFaRetPfkEM&sid=eb2d4d05fe8ae476&type=tcp&headerType=none#🇪🇺 🍋 Цитрус
+
+vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@72.56.53.26:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=status74.killershop.shop&fp=firefox&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&sid=1b2a3f&type=tcp&headerType=none#🇪🇺 🥭 Манго
+
+vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@91.108.189.10:443?encryption=none&security=reality&sni=91-108-189-10.sslip.io&fp=chrome&pbk=Der0ecA0XVxBF6ZDWRaH2piMh2cuCsDN1zqzr5HDB1M&sid=cf24c8ef2fb0a005&type=grpc&mode=gun&authority=&serviceName=grpc#🇪🇺 🫐 Ягоды
+
+hysteria2://41edb44c8e@103.88.243.142:11592?security=tls&fm=%7B%7D&sni=srv-17e124.21freedom.net#🇪🇺 🍷 Вишня
+
+vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?encryption=none&security=tls&fp=chrome&type=ws&path=%2F&headers=%7B%0A%20%20%22Host%22%3A%20%22%22%0A%7D#🇪🇺 🍏 Пряное яблоко
+
+vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?encryption=none&security=tls&sni=baza221.wba-pn.ru&type=ws&path=%2F%23Farah_VPN-175&headers=%7B%0A%20%20%22Host%22%3A%20%22%22%0A%7D#🇪🇺 🍓 Клубничный микс
+
+vless://54b7761a-113d-4f4c-8552-95cf3e314f15@132.243.242.216:9543?flow=xtls-rprx-vision&encryption=none&security=reality&sni=storage.yandexcloud.net&fp=firefox&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=123abcdf&type=tcp&headerType=none#🇪🇺 🍬 Дюшес
+
+vless://54b7761a-113d-4f4c-8552-95cf3e314f15@212.192.3.237:9543?flow=xtls-rprx-vision&encryption=none&security=reality&sni=storage.yandexcloud.net&fp=firefox&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=123abcdf&type=tcp&headerType=none#🇪🇺 🍊 Апельсин
+
+vless://f8d52ece-fad4-478d-875d-df6eed3befa7@pl-b1.golangwikito.cfd:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=pl-b1.golangwikito.cfd&fp=firefox&pbk=DsTVLCehsKvfFGtNZU5leKOLTlEp28qeifHYtRKOFwg&sid=4df7c47222f104ba&type=tcp&headerType=none#🇪🇺 🍇 Виноград
+
+vless://2b884bbc-5674-4360-a782-62189b5ec314@138.249.14.235:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=by.global-cdn.org&fp=firefox&pbk=VJW18faTJ9MNU_LWHziWlo-BTrevTZ9xxtaif553CRo&sid=7a3f9e2b1c8d4f6a&spx=%2F&type=tcp&headerType=none&fragment=256%2Cnull%2Ctlshello%2C2&fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delays%22%3A%5B%220%22%2C%220%22%5D%2C%22length%22%3A%22256%22%2C%22packets%22%3A%22tlshello%22%2C%22maxSplit%22%3A%222%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D#🇪🇺 🍒 Вишня-кола
+
+vless://cc2ab5b7-aca2-42a8-a537-f74ee7cb85e0@31.77.138.120:8443?encryption=none&security=reality&sni=severny-bloknot.duckdns.org&fp=firefox&pbk=eYOvwQkmEKNLG4TY7hYaU1x1i7IUTH6NFPUAQMyCn0Q&sid=47fe4c839ccdcbb4&type=grpc&mode=gun&authority=&serviceName=vless-grpc-reality#🇪🇺 🥤 Кола
+
+vless://850ed7d3-16e8-5f5f-8ab1-8b48dbd2f685@84.38.185.114:443?encryption=mlkem768x25519plus.xorpub.0rtt.BCFY3heiOW_4X1RRQP32oCnct5yY0zxGH1NBjGoluEw&security=tls&sni=gamerfriends.net&alpn=http%2F1.1&fp=firefox&type=ws&host=gamerfriends.net&path=%2Fws-9eb2bb33749afa327da7c8f7&headers=%7B%0A%20%20%22Host%22%3A%20%22gamerfriends.net%22%0A%7D#🇪🇺 🌴 Тропический микс
+
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.3.81:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&type=ws&host=site.check-looks.space&path=%2F&headers=%7B%0A%20%20%22Host%22%3A%20%22site.check-looks.space%22%0A%7D#🇪🇺 🍈 Бабл-гам
+
+vless://e82fb509-5254-438d-a724-cbc2c8e79adc@dankje-up.mycarservhpdd10.ir:63969?encryption=mlkem768x25519plus.native.0rtt.JT8OuRFRJgXrh_Oto5CPrvMMMiA7rFuXu62seaSTzF8&security=reality&sni=www.icloud.com&fp=chrome&pbk=_mUohWR7mC1fMZxmRVEIXanVeJEpMg61JSy2XljtXiQ&sid=b49d36bc2b688e9a&type=xhttp&mode=auto&path=%2F#🇪🇺 ⚡ Энергетик
